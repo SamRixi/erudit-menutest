@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nos plats | Érudit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Lobster+Two:ital,wght@1,700&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top bar">
+  <a class="round" href="index.html" aria-label="Retour à l'accueil">‹</a>
+  <h1 class="logo">ÉRUDIT</h1>
+</header>
+<nav class="chips" id="chips" aria-label="Catégories"></nav>
+<main class="wrap">
+  <h2 id="title">Tout le menu</h2>
+  <div class="list" id="list"></div>
+</main>
+<dialog id="viewer" aria-label="Aperçu 3D du plat">
+  <model-viewer id="mv" camera-controls disable-pan touch-action="none" interaction-prompt="none" camera-orbit="30deg 62deg 140%" min-camera-orbit="auto 25deg 80%" max-camera-orbit="auto 88deg 220%" shadow-intensity="1" exposure="1.1" environment-image="neutral" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto" alt="Modèle 3D du plat">
+    <button slot="ar-button" class="arbtn" type="button">Voir en AR</button>
+  </model-viewer>
+  <h3 id="vtitle"></h3>
+  <p class="hint">Faites tourner avec le doigt · pincez pour zoomer</p>
+  <button class="vbtn close" id="close" type="button" aria-label="Fermer"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <button class="vbtn reset" id="reset" type="button" aria-label="Recentrer le plat"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
+</dialog>
+<script type="module" src="js/vendor/model-viewer.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>
